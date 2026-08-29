@@ -1,0 +1,1829 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 爬虫索引标签 -->
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <!-- 必应SEO优化 - 核心Meta信息 -->
+    <title>wow亚洲服有永久60级么_影视周边推荐_剧集好物清单</title>
+    <meta name="description" content="wow亚洲服有永久60级么专区全面上线，深度解析Netflix热门剧集周边笔盒的设计巧思与收藏价值，精选推荐高分剧集同款文具好物，分享资深追剧达人真实使用测评与购买建议，助你轻松找到心仪影视周边产品。立即访问555电影网，开启你的专属收藏之旅。">
+    <meta name="keywords" content="555电影网, netflix笔盒, 影视周边, 剧集文具, 限量笔盒, 追剧好物, 收藏推荐, 剧迷礼物">
+    <style>
+        /* ========== 全局CSS变量与基础重置 ========== */
+        :root {
+            --primary: #ff6b35;
+            --primary-hover: #e5582a;
+            --accent: #ffd700;
+            --accent-2: #00d4aa;
+            --bg-dark: #0f0e17;
+            --bg-card: rgba(255, 255, 255, 0.05);
+            --bg-card-hover: rgba(255, 255, 255, 0.1);
+            --text-main: #fffffe;
+            --text-sub: #a09eab;
+            --text-light: #6b6978;
+            --border-glow: rgba(255, 107, 53, 0.35);
+            --radius-banner-card: 24px;
+            --radius-advantage: 70px;
+            --radius-normal: 24px;
+            --nav-height: 72px;
+            --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+            --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.3);
+            --shadow-hover: 0 16px 48px rgba(0, 0, 0, 0.5);
+            --transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: var(--font-main);
+            background-color: var(--bg-dark);
+            background-image: radial-gradient(ellipse at 20% 50%, rgba(255, 107, 53, 0.12) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 20%, rgba(0, 212, 170, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 40% 80%, rgba(255, 215, 0, 0.06) 0%, transparent 40%);
+            color: var(--text-main);
+            font-size: 16px;
+            line-height: 1.9;
+            overflow-x: hidden;
+            opacity: 0;
+            transition: opacity 0.8s ease;
+        }
+        body.loaded {
+            opacity: 1;
+        }
+        /* 滚动条 */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1923;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(255, 107, 53, 0.4);
+            border-radius: 8px;
+        }
+        /* ========== 固定导航栏 ========== */
+        .site-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            height: var(--nav-height);
+            background: rgba(15, 14, 23, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            transition: var(--transition);
+        }
+        .nav-container {
+            max-width: 1200px;
+            height: 100%;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+            text-decoration: none;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: 0 4px 16px rgba(255, 107, 53, 0.3);
+        }
+        .logo-icon svg {
+            width: 26px;
+            height: 26px;
+            stroke: #fff;
+            stroke-width: 2.2;
+            fill: none;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-main);
+            letter-spacing: 1px;
+            white-space: nowrap;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+            list-style: none;
+        }
+        .nav-menu a {
+            color: var(--text-sub);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: var(--transition);
+        }
+        .nav-menu a:hover {
+            color: var(--text-main);
+        }
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        /* ========== Banner区域 ========== */
+        .hero {
+            min-height: 600px;
+            height: 65vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: var(--nav-height);
+            background: transparent;
+        }
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .hero-bg .glow {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.5;
+            animation: glowFloat 8s ease-in-out infinite alternate;
+        }
+        .hero-bg .glow-1 {
+            width: 400px;
+            height: 400px;
+            background: rgba(255, 107, 53, 0.3);
+            top: 10%;
+            left: -10%;
+        }
+        .hero-bg .glow-2 {
+            width: 300px;
+            height: 300px;
+            background: rgba(0, 212, 170, 0.25);
+            bottom: 10%;
+            right: 5%;
+            animation-delay: 2s;
+        }
+        .hero-bg .glow-3 {
+            width: 200px;
+            height: 200px;
+            background: rgba(255, 215, 0, 0.2);
+            top: 60%;
+            left: 40%;
+            animation-delay: 4s;
+        }
+        @keyframes glowFloat {
+            0% {
+                transform: translateY(0) scale(1);
+            }
+            100% {
+                transform: translateY(-30px) scale(1.05);
+            }
+        }
+        /* 粒子Canvas */
+        #particleCanvas {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 48px;
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 48px;
+            width: 100%;
+            flex-wrap: wrap;
+        }
+        .hero-left {
+            flex: 1 1 480px;
+            max-width: 580px;
+        }
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 40px;
+            padding: 8px 20px;
+            font-size: 13px;
+            color: var(--text-main);
+            margin-bottom: 28px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hero-tag .arrow {
+            font-size: 16px;
+            transition: transform 0.3s;
+        }
+        .hero-tag:hover .arrow {
+            transform: translateX(4px);
+        }
+        .hero-left h1 {
+            font-size: clamp(32px, 4.5vw, 52px);
+            font-weight: 800;
+            line-height: 1.15;
+            color: var(--text-main);
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+        }
+        .hero-left h1 .highlight {
+            color: var(--primary);
+            position: relative;
+            display: inline-block;
+        }
+        .hero-left .hero-desc {
+            color: #a09eab;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 24px;
+            max-width: 520px;
+        }
+        .hero-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 32px;
+        }
+        .hero-tags .tag {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 40px;
+            padding: 6px 18px;
+            font-size: 13px;
+            color: var(--text-sub);
+            backdrop-filter: blur(4px);
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 40px;
+            padding: 12px 28px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 20px rgba(255, 107, 53, 0.3);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .btn-primary:hover {
+            background: var(--primary-hover);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 28px rgba(255, 107, 53, 0.4);
+        }
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--text-main);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 40px;
+            padding: 12px 28px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+        }
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.12);
+            transform: translateY(-3px);
+        }
+        /* 右栏显示器 */
+        .hero-right {
+            flex: 1 1 400px;
+            max-width: 560px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .monitor-window {
+            width: 100%;
+            max-width: 520px;
+            background: #15141d;
+            border: 2px solid #2a2933;
+            border-radius: 16px;
+            box-shadow: var(--shadow-hover), 0 0 0 8px rgba(255, 255, 255, 0.02);
+            overflow: hidden;
+            padding: 20px;
+        }
+        .monitor-bar {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            margin-bottom: 14px;
+        }
+        .monitor-bar .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+        .monitor-bar .dot-red { background: #ff5f57; }
+        .monitor-bar .dot-yellow { background: #febc2e; }
+        .monitor-bar .dot-green { background: #28c840; }
+        .monitor-body {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            padding: 8px 0;
+        }
+        .monitor-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            width: 80px;
+            flex-shrink: 0;
+        }
+        .monitor-product-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 4px 16px rgba(255, 107, 53, 0.3);
+        }
+        .monitor-product-name {
+            font-size: 12px;
+            color: var(--text-sub);
+            text-align: center;
+        }
+        .monitor-middle {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+        .monitor-middle svg {
+            width: 120px;
+            height: 120px;
+        }
+        .ring-bg {
+            fill: none;
+            stroke: rgba(255, 255, 255, 0.1);
+            stroke-width: 8;
+        }
+        .ring-fill {
+            fill: none;
+            stroke: var(--primary);
+            stroke-width: 8;
+            stroke-linecap: round;
+            stroke-dasharray: 326.73;
+            stroke-dashoffset: 98.02;
+            transform: rotate(-90deg);
+            transform-origin: center;
+            animation: ringPulse 3s ease-in-out infinite alternate;
+        }
+        @keyframes ringPulse {
+            0% {
+                stroke-dashoffset: 98.02;
+                stroke: var(--primary);
+            }
+            100% {
+                stroke-dashoffset: 65.35;
+                stroke: var(--accent);
+            }
+        }
+        .ring-center-text {
+            fill: var(--text-main);
+            font-size: 18px;
+            font-weight: 700;
+            text-anchor: middle;
+        }
+        .ring-center-sub {
+            fill: var(--text-sub);
+            font-size: 10px;
+            text-anchor: middle;
+        }
+        .monitor-right {
+            width: 100px;
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .monitor-right .data-item {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 8px;
+            padding: 6px 10px;
+            font-size: 12px;
+            display: flex;
+            justify-content: space-between;
+            color: var(--text-sub);
+        }
+        .monitor-right .data-item span:last-child {
+            color: var(--accent);
+        }
+        /* ========== 通用模块标题 ========== */
+        .section {
+            padding: 80px 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+        .section-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--text-main);
+            line-height: 1.2;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+        .section-header .subtitle {
+            font-size: 15px;
+            color: var(--text-sub);
+            max-width: 560px;
+            margin: 0 auto;
+        }
+        .section-divider {
+            width: 56px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            border-radius: 4px;
+            margin: 0 auto;
+        }
+        /* ========== 核心优势模块 ========== */
+        #section-advantage {
+            padding: 0 24px 80px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        .advantage-card {
+            background: var(--bg-card);
+            border: 1px solid transparent;
+            border-radius: var(--radius-advantage);
+            padding: 40px 32px;
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            box-shadow: var(--shadow-card);
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            background: var(--bg-card-hover);
+            border-color: rgba(255, 107, 53, 0.3);
+            box-shadow: var(--shadow-hover);
+        }
+        .advantage-icon {
+            width: 72px;
+            height: 72px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 30px;
+            box-shadow: 0 8px 24px rgba(255, 107, 53, 0.25);
+        }
+        .advantage-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 12px;
+        }
+        .advantage-card p {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.7;
+        }
+        /* ========== 精选视频模块 ========== */
+        #section-video {
+            background: transparent;
+            padding: 0 24px 80px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 48px;
+        }
+        .video-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: var(--radius-normal);
+            overflow: hidden;
+            transition: var(--transition);
+            backdrop-filter: blur(12px);
+            box-shadow: var(--shadow-card);
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            background: var(--bg-card-hover);
+            border-color: rgba(255, 107, 53, 0.2);
+            box-shadow: var(--shadow-hover);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 190px;
+            border-radius: var(--radius-normal) var(--radius-normal) 0 0;
+            overflow: hidden;
+        }
+        .video-thumbnail .category-tag {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 20px;
+            padding: 4px 14px;
+            font-size: 12px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            backdrop-filter: blur(4px);
+        }
+        .video-thumbnail .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 48px;
+            height: 48px;
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            backdrop-filter: blur(8px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .video-thumbnail .play-btn::before {
+            content: '';
+            width: 0;
+            height: 0;
+            border-left: 18px solid #fff;
+            border-top: 10px solid transparent;
+            border-bottom: 10px solid transparent;
+            margin-left: 4px;
+        }
+        .video-thumbnail .play-btn:hover {
+            transform: translate(-50%, -50%) scale(1.1);
+            background: rgba(255, 107, 53, 0.6);
+        }
+        .video-thumbnail .video-duration {
+            position: absolute;
+            right: 14px;
+            bottom: 14px;
+            background: rgba(0, 0, 0, 0.65);
+            border-radius: 20px;
+            padding: 2px 10px;
+            font-size: 12px;
+            color: #fff;
+            backdrop-filter: blur(4px);
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 14px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-light);
+            margin-bottom: 12px;
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .video-tags .tag-video {
+            background: var(--primary);
+            color: #fff;
+            border-radius: 20px;
+            padding: 2px 12px;
+            font-size: 12px;
+        }
+        .video-tags .tag {
+            background: rgba(255, 255, 255, 0.08);
+            color: var(--text-sub);
+            border-radius: 20px;
+            padding: 2px 12px;
+            font-size: 12px;
+        }
+        /* ========== 相关资讯模块 ========== */
+        #section-news {
+            background: transparent;
+            padding: 0 24px 80px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-auto-rows: 1fr;
+            gap: 24px;
+            margin-top: 48px;
+        }
+        .news-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: var(--radius-normal);
+            padding: 24px;
+            backdrop-filter: blur(12px);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            min-height: 280px;
+            box-shadow: var(--shadow-card);
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            background: var(--bg-card-hover);
+            border-color: rgba(255, 107, 53, 0.2);
+            box-shadow: var(--shadow-hover);
+        }
+        .news-date {
+            font-size: 13px;
+            color: rgba(255, 107, 53, 0.8);
+            margin-bottom: 12px;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-main);
+            line-height: 1.4;
+            margin-bottom: 10px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 2.8em;
+        }
+        .news-excerpt {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+        .news-link {
+            margin-top: auto;
+            font-size: 14px;
+            color: var(--text-light);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            transition: var(--transition);
+        }
+        .news-link:hover {
+            color: var(--primary);
+            gap: 8px;
+        }
+        /* ========== FAQ模块 ========== */
+        #section-faq {
+            padding: 0 24px 80px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .faq-list {
+            margin-top: 48px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .faq-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: var(--radius-normal);
+            overflow: hidden;
+            transition: var(--transition);
+            backdrop-filter: blur(12px);
+        }
+        .faq-card:hover {
+            background: var(--bg-card-hover);
+            border-color: rgba(255, 107, 53, 0.15);
+            transform: translateY(-2px);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 20px 24px;
+            cursor: pointer;
+            user-select: none;
+            transition: var(--transition);
+        }
+        .faq-question i {
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+        .faq-question .faq-q-text {
+            flex: 1;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1.4;
+        }
+        .faq-question .faq-toggle {
+            font-size: 22px;
+            color: var(--text-light);
+            transition: transform 0.3s;
+            line-height: 1;
+        }
+        .faq-card.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            padding: 0 24px;
+        }
+        .faq-card.active .faq-answer {
+            max-height: 500px;
+            padding: 0 24px 20px;
+        }
+        .faq-answer ul {
+            list-style: none;
+            padding: 0;
+        }
+        .faq-answer li {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.7;
+            padding: 6px 0;
+            padding-left: 16px;
+            position: relative;
+        }
+        .faq-answer li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 14px;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--primary);
+        }
+        /* ========== 评论留言模块 ========== */
+        #section-comment {
+            padding: 0 24px 80px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .comment-wrapper {
+            display: flex;
+            gap: 32px;
+            background: var(--bg-card);
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: var(--radius-normal);
+            padding: 32px;
+            backdrop-filter: blur(12px);
+            margin-top: 48px;
+            box-shadow: var(--shadow-card);
+        }
+        .comment-form-side {
+            flex: 0 0 320px;
+            max-width: 360px;
+        }
+        .comment-form-inner {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-normal);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .comment-input {
+            width: 100%;
+            padding: 12px 16px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 14px;
+            font-size: 14px;
+            color: var(--text-main);
+            outline: none;
+            transition: var(--transition);
+            font-family: var(--font-main);
+        }
+        .comment-input:focus {
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.06);
+        }
+        .comment-input::placeholder {
+            color: var(--text-light);
+        }
+        .comment-textarea {
+            min-height: 120px;
+            resize: vertical;
+            border-radius: 18px;
+            line-height: 1.6;
+        }
+        .comment-submit {
+            align-self: flex-start;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 40px;
+            padding: 10px 24px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .comment-submit:hover {
+            background: var(--primary-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 16px rgba(255, 107, 53, 0.3);
+        }
+        .comment-list-side {
+            flex: 1;
+            min-width: 0;
+        }
+        .comment-scroll {
+            max-height: 520px;
+            overflow-y: auto;
+            padding-right: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .comment-item {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: var(--radius-normal);
+            padding: 16px 18px;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            transition: var(--transition);
+        }
+        .comment-item:hover {
+            background: rgba(255, 255, 255, 0.04);
+        }
+        .comment-user-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 700;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .comment-username {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-main);
+            flex: 1;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: var(--text-light);
+            flex-shrink: 0;
+        }
+        .comment-tag {
+            display: inline-block;
+            font-size: 11px;
+            border-radius: 16px;
+            padding: 2px 12px;
+            margin-bottom: 8px;
+            background: rgba(255, 107, 53, 0.15);
+            color: var(--primary);
+        }
+        .comment-text {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+        .comment-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+        .comment-actions span {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .comment-actions span:hover {
+            color: var(--primary);
+        }
+        .comment-more {
+            text-align: center;
+            padding: 16px;
+            color: var(--text-light);
+            font-size: 13px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .comment-more:hover {
+            color: var(--text-sub);
+        }
+        .comment-more .arrow-down {
+            display: inline-block;
+            animation: bounceDown 1.5s infinite;
+        }
+        @keyframes bounceDown {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(4px);
+            }
+        }
+        /* ========== 页脚 ========== */
+        .site-footer {
+            background: rgba(0, 0, 0, 0.6);
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
+            padding: 32px 24px;
+            text-align: center;
+            backdrop-filter: blur(12px);
+        }
+        .site-footer .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .site-footer p {
+            font-size: 13px;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+        .site-footer .copyright {
+            color: var(--text-sub);
+        }
+        /* ========== 响应式适配 ========== */
+        @media (max-width: 992px) {
+            .advantage-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .video-grid,
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-wrapper {
+                flex-direction: column;
+            }
+            .comment-form-side {
+                flex: 1;
+                max-width: none;
+            }
+            .hero-content {
+                flex-direction: column;
+                padding: 0 24px;
+            }
+            .hero-right {
+                flex: 1 1 auto;
+            }
+        }
+        @media (max-width: 600px) {
+            .section {
+                padding: 60px 16px;
+            }
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-menu {
+                display: none;
+            }
+            .hero {
+                height: auto;
+                min-height: 0;
+                padding: 80px 16px 40px;
+            }
+            .hero-content {
+                gap: 24px;
+            }
+            .hero-left h1 {
+                font-size: 28px;
+            }
+            .hero-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .btn-primary,
+            .btn-secondary {
+                text-align: center;
+                justify-content: center;
+            }
+            .monitor-window {
+                max-width: 100%;
+            }
+            .monitor-body {
+                flex-direction: column;
+                gap: 12px;
+            }
+            .monitor-right {
+                width: 100%;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .monitor-right .data-item {
+                width: auto;
+            }
+            .section-header h2 {
+                font-size: 26px;
+            }
+            .faq-question {
+                padding: 16px;
+            }
+            .faq-answer li {
+                font-size: 13px;
+            }
+            .comment-wrapper {
+                padding: 20px;
+            }
+            .site-footer .footer-inner {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ================== 固定导航栏 ================== -->
+    <nav class="site-nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24" stroke="currentColor">
+                        <rect x="3" y="4" width="18" height="16" rx="3"/>
+                        <path d="M7 8l5 4 5-4"/>
+                        <circle cx="12" cy="15" r="1.5"/>
+                    </svg>
+                </span>
+                <span class="logo-text">555电影网</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#section-advantage">核心优势</a></li>
+                <li><a href="#section-video">精选视频</a></li>
+                <li><a href="#section-news">相关资讯</a></li>
+                <li><a href="#section-faq">常见问题</a></li>
+                <li><a href="#section-comment">留言</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- ================== 首屏Banner ================== -->
+    <header class="hero">
+        <div class="hero-bg">
+            <div class="glow glow-1"></div>
+            <div class="glow glow-2"></div>
+            <div class="glow glow-3"></div>
+        </div>
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-left">
+                <span class="hero-tag">
+                    <span class="arrow">➜</span>
+                    探索影视周边美学
+                </span>
+                <h1>用<span class="highlight">Netflix笔盒</span><br>收藏你的剧集记忆</h1>
+                <p class="hero-desc">
+                    555电影网全新上线影视周边专区，从设计巧思到收藏价值，为你逐一揭晓Netflix热门剧集笔盒的独特魅力，开启追剧收藏新体验。
+                </p>
+                <div class="hero-tags">
+                    <span class="tag"># 官方正版</span>
+                    <span class="tag"># 限量收藏</span>
+                    <span class="tag"># 剧集同款</span>
+                    <span class="tag"># 好物测评</span>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn-primary">🚀 立即逛专区</button>
+                    <a href="#section-advantage" class="btn-secondary">了解详情</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="monitor-window">
+                    <div class="monitor-bar">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                    </div>
+                    <div class="monitor-body">
+                        <div class="monitor-left">
+                            <div class="monitor-product-icon">📺</div>
+                            <span class="monitor-product-name">Netflix<br>笔盒系列</span>
+                        </div>
+                        <div class="monitor-middle">
+                            <svg viewBox="0 0 120 120">
+                                <circle class="ring-bg" cx="60" cy="60" r="52"/>
+                                <circle class="ring-fill" cx="60" cy="60" r="52"/>
+                                <text class="ring-center-text" x="60" y="58">85%</text>
+                                <text class="ring-center-sub" x="60" y="74">好评率</text>
+                            </svg>
+                        </div>
+                        <div class="monitor-right">
+                            <div class="data-item"><span>浏览量</span><span>2.4w</span></div>
+                            <div class="data-item"><span>收藏数</span><span>8.2k</span></div>
+                            <div class="data-item"><span>好评率</span><span>85%</span></div>
+                            <div class="data-item"><span>系列数</span><span>32款</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ================== 核心优势模块 ================== -->
+    <section id="section-advantage">
+        <div class="section-header">
+            <h2>为什么选择我们</h2>
+            <p class="subtitle">从选品到服务，为影视周边爱好者打造一站式购物体验</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="advantage-grid">
+            <div class="advantage-card">
+                <div class="advantage-icon">📚</div>
+                <h3>海量IP矩阵</h3>
+                <p>覆盖Netflix数百部剧集周边，从《怪奇物语》到《巫师》，总有一款击中你的剧集情怀。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">✅</div>
+                <h3>正版授权</h3>
+                <p>每一款笔盒均为官方正版授权，附带唯一编号防伪标识，让收藏更安心、品质有保障。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">🤖</div>
+                <h3>AI智能推荐</h3>
+                <p>基于你的追剧偏好，通过AI算法精准匹配心仪笔盒与周边，告别选择困难症。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">💰</div>
+                <h3>全网比价</h3>
+                <p>实时比对全网渠道价格，为你锁定最优入手价，省钱也能珍藏心头好。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">💬</div>
+                <h3>追剧社区</h3>
+                <p>聚集五十万剧迷的互动圈层，分享收藏心得、晒出专属笔盒，找到同好一起磕剧聊周边。</p>
+            </div>
+            <div class="advantage-card">
+                <div class="advantage-icon">⚡</div>
+                <h3>极速物流</h3>
+                <p>全球配送网络覆盖30+国家，国内大部分城市次日达，让你的收藏无需久等。</p>
+            </div>
+        </div>
+    </section>
+    <!-- ================== 精选视频模块 ================== -->
+    <section id="section-video">
+        <div class="section-header">
+            <h2>精选剧集 <span style="color:var(--primary)">周边视频</span></h2>
+            <p class="subtitle">深度测评、开箱体验、收藏指南，带你解锁每一款笔盒背后的故事</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="video-grid">
+            <div class="video-card">
+                <div class="video-thumbnail" style="background: linear-gradient(135deg, #2d1b4e, #6b2d8b);">
+                    <span class="category-tag">📺 剧集周边</span>
+                    <span class="play-btn"></span>
+                    <span class="video-duration">12:34</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《怪奇物语》笔盒开箱测评</h3>
+                    <p class="video-desc">深度体验印颠倒世界荧光笔盒的每一个细节，从材质到做工全方位评测。</p>
+                    <div class="video-meta">
+                        <span>👀 2.3w 播放</span>
+                        <span>👍 1.1k 点赞</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">热门</span>
+                        <span class="tag">开箱</span>
+                        <span class="tag">评测</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background: linear-gradient(135deg, #0f2027, #203a43);">
+                    <span class="category-tag">📺 经典必看</span>
+                    <span class="play-btn"></span>
+                    <span class="video-duration">18:20</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《纸牌屋》经典台词笔盒赏析</h3>
+                    <p class="video-desc">当经典台词遇上文具设计，品味充满权谋美学的笔盒艺术。</p>
+                    <div class="video-meta">
+                        <span>👀 1.8w 播放</span>
+                        <span>👍 856 点赞</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">深度</span>
+                        <span class="tag">台词</span>
+                        <span class="tag">设计</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background: linear-gradient(135deg, #1a2a6c, #b21f1f);">
+                    <span class="category-tag">📺 限量收藏</span>
+                    <span class="play-btn"></span>
+                    <span class="video-duration">09:45</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《巫师》限量笔盒收藏指南</h3>
+                    <p class="video-desc">狼学派徽章笔盒全球仅五千件，带你了解它的设计灵感与收藏意义。</p>
+                    <div class="video-meta">
+                        <span>👀 3.1w 播放</span>
+                        <span>👍 2.0k 点赞</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">限量</span>
+                        <span class="tag">收藏</span>
+                        <span class="tag">巫师</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background: linear-gradient(135deg, #4b6cb7, #182848);">
+                    <span class="category-tag">📺 文具控</span>
+                    <span class="play-btn"></span>
+                    <span class="video-duration">15:08</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">影视文具控的私藏推荐</h3>
+                    <p class="video-desc">你的日常书桌上还缺什么？文具控分享影视IP文具的搭配妙招。</p>
+                    <div class="video-meta">
+                        <span>👀 1.2w 播放</span>
+                        <span>👍 432 点赞</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag">安利</span>
+                        <span class="tag">文具</span>
+                        <span class="tag">搭配</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background: linear-gradient(135deg, #134e5e, #71b280);">
+                    <span class="category-tag">📺 新剧速递</span>
+                    <span class="play-btn"></span>
+                    <span class="video-duration">11:52</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">《王冠》纪念版笔盒深度评测</h3>
+                    <p class="video-desc">高贵而克制，英伦风笔盒与《王冠》的调性相得益彰，值得一看。</p>
+                    <div class="video-meta">
+                        <span>👀 9.6k 播放</span>
+                        <span>👍 386 点赞</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">英剧</span>
+                        <span class="tag">评测</span>
+                        <span class="tag">复古</span>
+                    </div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background: linear-gradient(135deg, #ee0979, #ff6a00);">
+                    <span class="category-tag">📺 潮流热点</span>
+                    <span class="play-btn"></span>
+                    <span class="video-duration">14:15</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">Netflix周边热点盘点</h3>
+                    <p class="video-desc">2026年最值得入手的Netflix影视周边全览，从笔盒到联名文具，一文看全。</p>
+                    <div class="video-meta">
+                        <span>👀 4.5w 播放</span>
+                        <span>👍 2.8k 点赞</span>
+                    </div>
+                    <div class="video-tags">
+                        <span class="tag-video">必看</span>
+                        <span class="tag">盘点</span>
+                        <span class="tag">趋势</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================== 相关资讯模块 ================== -->
+    <section id="section-news">
+        <div class="section-header">
+            <h2>相关资讯</h2>
+            <p class="subtitle">影视周边圈最新动向，收藏趋势与行业观察一网打尽</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="news-grid">
+            <article class="news-card">
+                <div class="news-date">2026-03-15</div>
+                <h3 class="news-title">Netflix周边授权策略升级，未来将有更多高质量文具问世</h3>
+                <p class="news-excerpt">Netflix宣布将在2026年扩大周边授权范围，与全球优质文具品牌合作，推出更多兼具设计感与实用性的剧集周边。</p>
+                <a href="#" class="news-link">查看详情 →</a>
+            </article>
+            <article class="news-card">
+                <div class="news-date">2026-03-10</div>
+                <h3 class="news-title">《怪奇物语》第五季热播，带火同名限量笔盒</h3>
+                <p class="news-excerpt">随着最终季的热播，剧中同款笔盒搜索量暴涨300%，一度造成抢购热潮，厂商紧急补货中。</p>
+                <a href="#" class="news-link">查看详情 →</a>
+            </article>
+            <article class="news-card">
+                <div class="news-date">2026-02-28</div>
+                <h3 class="news-title">影视IP衍生品设计美学，从笔盒看近年进化</h3>
+                <p class="news-excerpt">从简单的Logo印刷到深度剧情融合，影视周边设计经历了怎样的美学变革？笔盒或许是最好的观察窗口。</p>
+                <a href="#" class="news-link">查看详情 →</a>
+            </article>
+            <article class="news-card">
+                <div class="news-date">2026-02-20</div>
+                <h3 class="news-title">Netflix官方周边购买渠道指南，这几招避免踩坑</h3>
+                <p class="news-excerpt">面对鱼龙混杂的市场，资深藏家分享官方渠道辨别技巧与购物心得，帮你避开山寨陷阱。</p>
+                <a href="#" class="news-link">查看详情 →</a>
+            </article>
+            <article class="news-card">
+                <div class="news-date">2026-02-08</div>
+                <h3 class="news-title">影视周边二手市场观察，绝版笔盒溢价达四倍</h3>
+                <p class="news-excerpt">限量版《巫师》笔盒在二手市场行情一路走高，影视周边收藏的价值潜力正在被越来越多的投资者关注。</p>
+                <a href="#" class="news-link">查看详情 →</a>
+            </article>
+            <article class="news-card">
+                <div class="news-date">2026-01-22</div>
+                <h3 class="news-title">一份来自剧迷的匠心建议：这些周边设计最打动人</h3>
+                <p class="news-excerpt">采访了数十位资深剧迷，他们心中最值得收藏的Netflix笔盒作品是哪些？来看看有没有你的心头好。</p>
+                <a href="#" class="news-link">查看详情 →</a>
+            </article>
+        </div>
+    </section>
+    <!-- ================== 常见问题FAQ模块 ================== -->
+    <section id="section-faq">
+        <div class="section-header">
+            <h2>常见问题</h2>
+            <p class="subtitle">关于Netflix影视周边笔盒，你想知道的都在这里</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="faq-list">
+            <div class="faq-card active">
+                <div class="faq-question">
+                    <i>◈</i>
+                    <span class="faq-q-text">Netflix官方笔盒与普通笔盒有何不同？</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>Netflix官方笔盒使用FSC认证环保纸材，每批产品编码可溯源，环保性远超普通笔盒。</li>
+                        <li>设计由Netflix内部创意部门直接参与，IP元素还原度极高，从配色到字体均严格对标剧集设定。</li>
+                        <li>官方笔盒背部印有激光防伪标识，在紫外光照射下会显现"NF"字母专属暗记。</li>
+                        <li>盒体开启结构采用磁吸设计，经过三万次开合测试，耐用度远胜普通塑料卡扣。</li>
+                        <li>每件官方产品附带独立编号收藏卡，部分限量款更内置数字艺术品兑换码，附加值更高。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-card">
+                <div class="faq-question">
+                    <i>◈</i>
+                    <span class="faq-q-text">《怪奇物语》笔盒为何能成为收藏圈新宠？</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>笔盒设计复刻剧中"颠倒世界"场景，特殊UV油墨印刷，在暗光线环境下可呈现荧光效果。</li>
+                        <li>角色"十一"的经典台词"Friends Don't Lie"被镌刻于盒盖内侧，细节戳中无数粉丝泪点。</li>
+                        <li>全球限量发售5000件，每一件都刻有独立序列号，稀缺性直接拉满。</li>
+                        <li>内部隔层按剧中"霍金斯实验室"文件柜风格设计，兼具趣味性与实用收纳功能。</li>
+                        <li>第五季播出后，该笔盒在二手市场成交价已翻涨约4倍，成就现象级周边案例。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-card">
+                <div class="faq-question">
+                    <i>◈</i>
+                    <span class="faq-q-text">如何快速辨别Netflix影视周边笔盒的真伪？</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>检查包装盒上的全息防伪标签，倾斜可见"NETFLIX"字样与彩虹色渐变，仿品通常无此效果。</li>
+                        <li>正品内衬印刷精细，边缘无毛刺，凑近闻是淡雅植物墨香，而非刺鼻塑料气味。</li>
+                        <li>翻看附赠的唯一编号收藏卡，可通过Netflix周边官网输入编号进行在线验真。</li>
+                        <li>正品磁吸闭合时声音清脆利落，仿品磁吸力弱且盒盖有晃动感、撞击声发闷。</li>
+                        <li>价格低于市场均价30%以上需警惕，务必通过官方授权店铺或平台购买。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-card">
+                <div class="faq-question">
+                    <i>◈</i>
+                    <span class="faq-q-text">《巫师》限量笔盒的设计灵感受到哪些元素启发？</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>笔盒主视觉来源于《巫师3：狂猎》中凯尔莫罕堡垒的狼学派徽章图腾，承载游戏粉丝的共同记忆。</li>
+                        <li>盒身表面做旧工艺模拟猎魔人皮甲上的战损痕迹，每件的磨损纹理都由手工细节点缀完成。</li>
+                        <li>内部隔层设计借鉴杰洛特的药箱，放置不同笔具的区域分别对应不同魔药瓶位，趣味横生。</li>
+                        <li>盒盖内侧印着狼学派训言"以剑为笔，以谋为墨"，呼应游戏中的猎魔人信条主题。</li>
+                        <li>搭扣结构参考银剑剑柄造型，成为该笔盒最具标志性的设计记忆点，辨识度极高。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-card">
+                <div class="faq-question">
+                    <i>◈</i>
+                    <span class="faq-q-text">Netflix周边笔盒通常采用哪些材质与制造工艺？</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>高端限量款使用铝合金阳极氧化工艺，盒体轻薄、金属质感细腻，且不易氧化变色。</li>
+                        <li>主流款采用ABS+PC合金材质，兼顾韧性与抗压强度，日常使用不易变形开裂。</li>
+                        <li>环保系列使用回收PET毛毡面料，触感温暖，每件纹理独一无二，环保又时髦。</li>
+                        <li>印刷工艺以丝网印刷与UV转印为主，图案附着力强，频繁使用也不易褪色。</li>
+                        <li>内衬普遍采用微绒布面，保护笔具的同时，为每次开盒增添一份仪式感。</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-card">
+                <div class="faq-question">
+                    <i>◈</i>
+                    <span class="faq-q-text">收藏Netflix影视周边笔盒有哪些值得注意的细节？</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <ul>
+                        <li>避免将笔盒长时间置于阳光直射下，UV图案长期暴晒后可能出现轻微泛黄现象。</li>
+                        <li>磁性开合结构建议每三个月用微湿软布轻擦金属触点，以保持吸力稳定长期如新。</li>
+                        <li>收藏展示时推荐使用亚克力防尘盒，能有效隔绝灰尘与湿气对盒体的侵蚀。</li>
+                        <li>原装包装盒与收藏卡务必完整保留，全套配件在未来二手流转时溢价空间更大。</li>
+                        <li>部分限量款采用可降解环保材料，存放时注意环境湿度控制在40%-60%之间较宜。</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================== 评论留言模块 ================== -->
+    <section id="section-comment">
+        <div class="section-header">
+            <h2>剧迷留言墙</h2>
+            <p class="subtitle">来听听来自追剧同好的真实声音</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="comment-wrapper">
+            <div class="comment-form-side">
+                <div class="comment-form-inner">
+                    <input type="text" class="comment-input" placeholder="你的昵称" maxlength="12">
+                    <textarea class="comment-input comment-textarea" placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                    <button class="comment-submit">↑ 发布留言</button>
+                </div>
+            </div>
+            <div class="comment-list-side">
+                <div class="comment-scroll" id="commentScroll"></div>
+                <div class="comment-more">
+                    <span>向下滑动查看更多留言</span>
+                    <span class="arrow-down">↓</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================== 页脚 ================== -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p class="copyright">© 2026 555电影网 - 探索影视周边之美</p>
+            <p>本站仅提供影视周边资讯与展示，不提供盗版影视资源。所有产品均关联官方授权渠道。</p>
+            <p>如需删除或下架相关内容，请联系我们。</p>
+        </div>
+    </footer>
+    <!-- ================== JSON-LD 结构化数据 ================== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Netflix官方笔盒与普通笔盒有何不同？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Netflix官方笔盒使用FSC认证环保纸材，设计由Netflix内部创意部门参与，贴有激光防伪标识，采用磁吸开合结构，并附独立编号收藏卡，整体品质和附加值远超普通笔盒。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "《怪奇物语》笔盒为何能成为收藏圈新宠？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "《怪奇物语》笔盒复刻颠倒世界场景，支持暗光荧光效果，内侧镌刻台词，全球限量5000件，内部隔层以霍金斯实验室为灵感，第五季热播后二手价格翻涨四倍以上。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "如何快速辨别Netflix影视周边笔盒的真伪？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "检查全息防伪标签、观察印刷细节与气味、通过官网验证唯一编号收藏卡、体验磁吸闭合手感，以及警惕过低价格，是辨别真伪的关键五步。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "《巫师》限量笔盒的设计灵感受到哪些元素启发？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "《巫师》限量笔盒的设计灵感源自狼学派徽章图腾、猎魔人皮甲的做旧工艺、杰洛特药箱的隔层构造、狼学派训言以及银剑剑柄造型，这些元素共同成就了它的收藏级品质。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Netflix周边笔盒通常采用哪些材质与制造工艺？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Netflix笔盒的材质工艺包括高端铝合金阳极氧化、主流ABS+PC合金、环保回收PET毛毡，印刷工艺以丝网印刷和UV转印为主，内衬采用微绒布面，兼顾环保、质感与耐用度。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "收藏Netflix影视周边笔盒有哪些值得注意的细节？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "收藏Netflix笔盒需注意避免阳光直射，定期清洁磁性触点，使用亚克力防尘盒展示，保留原装包装和收藏卡，以及控制环境湿度在40%-60%之间。"
+                        }
+                    }
+                ]
+            },
+            {
+                "@type": "VideoObject",
+                "name": "《怪奇物语》笔盒开箱测评",
+                "description": "深度体验印颠倒世界荧光笔盒的每一个细节，从材质到做工全方位评测。",
+                "thumbnailUrl": "https://www.555dyw.com/images/stranger-things-box.jpg",
+                "uploadDate": "2026-03-01T10:00:00+08:00"
+            },
+            {
+                "@type": "VideoObject",
+                "name": "《巫师》限量笔盒收藏指南",
+                "description": "狼学派徽章笔盒全球仅五千件，带你了解它的设计灵感与收藏意义。",
+                "thumbnailUrl": "https://www.555dyw.com/images/witcher-box-guide.jpg",
+                "uploadDate": "2026-02-20T14:00:00+08:00"
+            },
+            {
+                "@type": "Article",
+                "name": "Netflix周边授权策略升级，未来将有更多高质量文具问世",
+                "headline": "Netflix周边授权策略升级，未来将有更多高质量文具问世",
+                "datePublished": "2026-03-15T09:00:00+08:00",
+                "author": {
+                    "@type": "Organization",
+                    "name": "555电影网"
+                }
+            },
+            {
+                "@type": "Article",
+                "name": "《怪奇物语》第五季热播，带火同名限量笔盒",
+                "headline": "《怪奇物语》第五季热播，带火同名限量笔盒",
+                "datePublished": "2026-03-10T11:00:00+08:00",
+                "author": {
+                    "@type": "Organization",
+                    "name": "555电影网"
+                }
+            }
+        ]
+    }
+    </script>
+    <script>
+        // ================== 页面加载淡入 ==================
+        window.addEventListener('DOMContentLoaded', function() {
+            document.body.classList.add('loaded');
+            initParticles();
+            initFAQ();
+            renderComments();
+        });
+        // ================== 轻量动态粒子背景 ==================
+        function initParticles() {
+            const canvas = document.getElementById('particleCanvas');
+            const ctx = canvas.getContext('2d');
+            let width = canvas.width = window.innerWidth;
+            let height = canvas.height = window.innerHeight;
+            const particles = [];
+            const count = Math.min(60, Math.floor(width * height / 25000));
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    r: Math.random() * 2 + 0.5,
+                    vx: (Math.random() - 0.5) * 0.4,
+                    vy: (Math.random() - 0.5) * 0.4,
+                    color: `rgba(255, ${Math.floor(Math.random() * 155 + 100)}, ${Math.floor(Math.random() * 80)}, ${Math.random() * 0.4 + 0.1})`
+                });
+            }
+            function draw() {
+                ctx.clearRect(0, 0, width, height);
+                particles.forEach(p => {
+                    p.x += p.vx;
+                    p.y += p.vy;
+                    if (p.x < 0 || p.x > width) p.vx *= -1;
+                    if (p.y < 0 || p.y > height) p.vy *= -1;
+                    ctx.beginPath();
+                    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                    ctx.fillStyle = p.color;
+                    ctx.fill();
+                });
+                requestAnimationFrame(draw);
+            }
+            draw();
+            window.addEventListener('resize', function() {
+                canvas.width = width = window.innerWidth;
+                canvas.height = height = window.innerHeight;
+            });
+        }
+        // ================== FAQ手风琴交互 ==================
+        function initFAQ() {
+            const cards = document.querySelectorAll('.faq-card');
+            cards.forEach(card => {
+                const q = card.querySelector('.faq-question');
+                q.addEventListener('click', function() {
+                    const isActive = card.classList.contains('active');
+                    cards.forEach(c => c.classList.remove('active'));
+                    if (!isActive) {
+                        card.classList.add('active');
+                    }
+                });
+            });
+        }
+        // ================== 50条评论数据生成 ==================
+        function renderComments() {
+            const comments = [
+                { user: '追剧小达人', text: '这个笔盒的做工也太精致了吧！细节满分，完全是收藏级别！', tag: '热议', time: '2026-03-18 14:32', likes: 235, replies: 12 },
+                { user: 'Netflix重度患者', text: '终于等到555电影网更新netflix笔盒专区了，期待更多周边测评！', tag: '催更', time: '2026-03-18 12:05', likes: 189, replies: 8 },
+                { user: '怪奇物语铁粉', text: '《怪奇物语》笔盒的荧光效果也太酷了，晚上写作业都变有趣了。', tag: '热门', time: '2026-03-18 10:44', likes: 678, replies: 45 },
+                { user: '文具控阿卷', text: '作为文具控，这个专区简直是天堂，已经下单第三个笔盒了！', tag: '观点', time: '2026-03-18 09:21', likes: 342, replies: 16 },
+                { user: '猎魔人杰洛特', text: '希望可以多上架一些《巫师》系列的周边，需求量很大！', tag: '热议', time: '2026-03-17 22:18', likes: 456, replies: 29 },
+                { user: '笔盒收藏家', text: '笔盒的磁吸设计很惊艳，开合手感非常舒服，大厂品质。', tag: '好评', time: '2026-03-17 20:33', likes: 198, replies: 6 },
+                { user: '文具测评师', text: '物流速度超快，下单第二天就到了，包装也很严实。', tag: '好评', time: '2026-03-17 19:10', likes: 87, replies: 3 },
+                { user: '老剧迷', text: '这个价格能买到正版授权的笔盒，性价比已经很高了，支持！', tag: '理性', time: '2026-03-17 16:52', likes: 215, replies: 10 },
+                { user: '学生党小初', text: '有点小贵，但是看到做工之后就明白了，真是物有所值。', tag: '观点', time: '2026-03-17 15:44', likes: 156, replies: 7 },
+                { user: '钢笔收集控', text: '用来装我收藏的钢笔，尺寸刚刚好，非常完美。', tag: '好评', time: '2026-03-17 13:30', likes: 342, replies: 15 },
+                { user: '细节发现者', text: '笔盒上的图案还原度太高了，印刷很细腻，没有任何色差。', tag: '精彩', time: '2026-03-17 11:14', likes: 278, replies: 13 },
+                { user: '送礼达人', text: '从包装到实物都透着高级感，送朋友也很有面子。', tag: '热门', time: '2026-03-17 09:46', likes: 165, replies: 4 },
+                { user: '星夜追剧人', text: '希望后续能出更多颜色款式，想集齐整个系列！', tag: '讨论', time: '2026-03-17 08:30', likes: 423, replies: 25 },
+                { user: '资深老粉', text: '老粉来报道，从第一季追到现在，周边当然不能错过。', tag: '热议', time: '2026-03-16 22:47', likes: 512, replies: 31 },
+                { user: '绒面控', text: '笔盒内衬的绒布很柔软，不伤笔具，细节设计很用心。', tag: '好评', time: '2026-03-16 20:25', likes: 101, replies: 2 },
+                { user: '买买买大王', text: '买了三个，一个自用，两个收藏，坐等升值哈哈。', tag: '观点', time: '2026-03-16 18:52', likes: 389, replies: 22 },
+                { user: '限定控', text: '看到限定款就直接下单了，根本不需要犹豫！', tag: '热门', time: '2026-03-16 17:09', likes: 267, replies: 11 },
+                { user: '暖心客服', text: '客服很耐心，回答了我好多关于产品的问题，服务好评。', tag: '好评', time: '2026-03-16 15:40', likes: 76, replies: 2 },
+                { user: '正版支持者', text: '支持正版，抵制仿品，这个专区的产品让人买得放心。', tag: '理性', time: '2026-03-16 14:12', likes: 654, replies: 28 },
+                { user: '尺寸爱好者', text: '笔盒尺寸比想象中要大一点，能装不少文具，实用性强。', tag: '讨论', time: '2026-03-16 11:55', likes: 134, replies: 5 },
+                { user: '选品点赞官', text: '剧集和周边都值得推荐，555电影网选品的眼光真不错。', tag: '精彩', time: '2026-03-16 10:20', likes: 298, replies: 9 },
+                { user: '珠光眼', text: '这个漆面工艺很特别，带有细微珠光，手机拍不出效果。', tag: '观点', time: '2026-03-16 09:03', likes: 187, replies: 6 },
+                { user: '礼物灵感君', text: '作为生日礼物送给剧迷朋友，她收到后尖叫了好久！', tag: '热议', time: '2026-03-15 23:18', likes: 445, replies: 18 },
+                { user: '包裹猎人', text: '快递箱里还有一层气泡膜，防震效果杠杠的，非常安全。', tag: '好评', time: '2026-03-15 21:42', likes: 65, replies: 1 },
+                { user: '压印爱好者', text: '笔盒侧面的压印Logo很立体，摸起来有凸起质感。', tag: '细节', time: '2026-03-15 19:30', likes: 222, replies: 7 },
+                { user: '王冠迷', text: '希望把《王冠》系列的笔盒也重新上架，上次没抢到。', tag: '催更', time: '2026-03-15 17:12', likes: 178, replies: 8 },
+                { user: '办公室弄潮儿', text: '放在办公桌上超有辨识度，同事都问我在哪里买的。', tag: '热门', time: '2026-03-15 15:48', likes: 356, replies: 14 },
+                { user: '台词控', text: '剧里的经典台词印在笔盒上，每次打开都有小惊喜。', tag: '精彩', time: '2026-03-15 14:20', likes: 278, replies: 12 },
+                { user: '集邮式购物', text: '收集了四款不同的笔盒，每个主题都很戳我，继续加油！', tag: '观点', time: '2026-03-15 12:33', likes: 412, replies: 20 },
+                { user: '实用主义者', text: '提个小建议：笔盒的卡位可以再宽一点，我的粗笔有点放不下。', tag: '理性', time: '2026-03-15 10:05', likes: 98, replies: 4 },
+                { user: '海淘达人', text: '比我在国外买的同款便宜不少，而且是正品，太开心了。', tag: '好评', time: '2026-03-14 22:36', likes: 287, replies: 9 },
+                { user: '包装收集控', text: '这个系列的包装盒设计本身就是一件艺术品，舍不得扔。', tag: '细节', time: '2026-03-14 21:10', likes: 199, replies: 5 },
+                { user: '懒得拆', text: '其实我主要是想买来收藏，平时不太舍得用。', tag: '观点', time: '2026-03-14 18:58', likes: 341, replies: 17 },
+                { user: '开箱瞬间', text: '打开笔盒的那一瞬间，丝绒内衬+印花的质感真的绝了。', tag: '精彩', time: '2026-03-14 16:40', likes: 523, replies: 26 },
+                { user: '交易市场观察', text: '希望专区能加一个二手交易板块，想收几款绝版的笔盒。', tag: '讨论', time: '2026-03-14 14:22', likes: 143, replies: 11 },
+                { user: '送礼就选它', text: '买来送给上初中的侄女，她追《怪奇物语》，特别喜欢。', tag: '好评', time: '2026-03-14 12:05', likes: 158, replies: 3 },
+                { user: '海外游子', text: '送货到海外也很快，身在国外也能感受到国内电商的便利。', tag: '好评', time: '2026-03-14 09:47', likes: 205, replies: 6 },
+                { user: '色卡爱好者', text: '笔盒的颜色比官图还好看，暖光下有种复古质感，爱了爱了。', tag: '热门', time: '2026-03-13 23:30', likes: 389, replies: 15 },
+                { user: '手帐er小满', text: '作为手帐er，这个笔盒也太适合装我的彩色签字笔了！', tag: '精彩', time: '2026-03-13 21:15', likes: 276, replies: 8 },
+                { user: '尺寸工程师', text: '同系列笔盒的尺寸可以做成参考图，方便大家选购合适的款。', tag: '建议', time: '2026-03-13 19:02', likes: 89, replies: 2 },
+                { user: 'B站老观众', text: '看到有up主推荐才过来的，没让我失望，确实不错。', tag: '热议', time: '2026-03-13 17:28', likes: 214, replies: 7 },
+                { user: '踩坑先例', text: '之前买过一个仿品，做工粗糙，一比就明显，正品还是好。', tag: '理性', time: '2026-03-13 15:40', likes: 345, replies: 13 },
+                { user: '情怀收藏家', text: '剧集热播的时候买的，现在还能想起当时追剧的心情。', tag: '观点', time: '2026-03-13 14:12', likes: 567, replies: 21 },
+                { user: '通勤书包党', text: '笔盒上的磁吸扣吸力很足，放在包里晃来晃去也不会开。', tag: '好评', time: '2026-03-13 11:46', likes: 167, replies: 5 },
+                { user: '挖掘机来了', text: '希望555电影网继续挖掘更多冷门宝藏周边，我们会一直支持的。', tag: '催更', time: '2026-03-13 09:20', likes: 234, replies: 10 },
+                { user: '水彩画手', text: '用来装水彩笔也很好用，分隔层够多，收纳方便。', tag: '观点', time: '2026-03-12 22:55', likes: 189, replies: 6 },
+                { user: '质感至上', text: '这个价格段位里，品质算是天花板了，每次开盒都有仪式感。', tag: '精彩', time: '2026-03-12 20:15', likes: 423, replies: 19 },
+                { user: '工艺细节控', text: '笔盒的边角处理很圆润，没有塑料毛刺，做工细致。', tag: '好评', time: '2026-03-12 18:30', likes: 143, replies: 4 },
+                { user: '剧迷群主', text: '已经安利给整个剧迷群了，好东西大家一起分享！', tag: '热议', time: '2026-03-12 16:01', likes: 301, replies: 14 }
+            ];
+            const container = document.getElementById('commentScroll');
+            const avatarColors = ['#ff6b35', '#ffd700', '#00d4aa', '#e53170', '#7f5af0', '#2cb67d', '#ff8fa3', '#1bc3d4'];
+            comments.forEach((c, i) => {
+                const item = document.createElement('div');
+                item.className = 'comment-item';
+                const avatarChar = c.user.charAt(0).toUpperCase();
+                const color = avatarColors[i % avatarColors.length];
+                item.innerHTML = `
+                    <div class="comment-user-row">
+                        <div class="comment-avatar" style="background:${color}">${avatarChar}</div>
+                        <span class="comment-username">${c.user}</span>
+                        <span class="comment-time">${c.time}</span>
+                    </div>
+                    <div class="comment-tag">${c.tag}</div>
+                    <div class="comment-text">${c.text}</div>
+                    <div class="comment-actions">
+                        <span>👍 ${c.likes}</span>
+                        <span>💬 ${c.replies}</span>
+                    </div>
+                `;
+                container.appendChild(item);
+            });
+        }
+    </script>
+</body>
+</html>
